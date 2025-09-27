@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "availableleaves-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/availableleaves/AvailableleavesWebPart.js",
+          "manifest": "./src/webparts/availableleaves/AvailableleavesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AvailableleavesWebPartStrings": "lib/webparts/availableleaves/loc/{locale}.js"
+  }
+}

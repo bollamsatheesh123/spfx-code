@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sickleaves-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sickleaves/SickleavesWebPart.js",
+          "manifest": "./src/webparts/sickleaves/SickleavesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SickleavesWebPartStrings": "lib/webparts/sickleaves/loc/{locale}.js"
+  }
+}

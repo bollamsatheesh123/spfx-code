@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sickleaves",
+    "libraryId": "bafa23ad-d60a-41a1-ad4a-a92afe82de7e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sickleaves",
+    "solutionShortDescription": "sickleaves description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

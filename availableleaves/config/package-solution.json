@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "availableleaves-client-side-solution",
+    "id": "23cae99b-6237-4e8a-82be-d227e8bf1fb8",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "availableleaves description"
+      },
+      "longDescription": {
+        "default": "availableleaves description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "availableleaves Feature",
+        "description": "The feature that activates elements of the availableleaves solution.",
+        "id": "2d99fbe2-9d93-49f3-bfd8-681202ae31c1",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/availableleaves.sppkg"
+  }
+}

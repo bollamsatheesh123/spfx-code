@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hrmsconsume-client-side-solution",
+    "id": "a80e2b3e-95cb-4b60-b399-e1b1ac0e23e9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "hrmsconsume description"
+      },
+      "longDescription": {
+        "default": "hrmsconsume description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "hrmsconsume Feature",
+        "description": "The feature that activates elements of the hrmsconsume solution.",
+        "id": "60f6aeea-e756-495a-831d-83a99f3d3131",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/hrmsconsume.sppkg"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "casualleaves-client-side-solution",
+    "id": "ebc55fcd-d125-4341-9032-151e9e2013fe",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "casualleaves description"
+      },
+      "longDescription": {
+        "default": "casualleaves description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "casualleaves Feature",
+        "description": "The feature that activates elements of the casualleaves solution.",
+        "id": "7003aa2f-0c09-46af-80f3-e4d89b697f95",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/casualleaves.sppkg"
+  }
+}

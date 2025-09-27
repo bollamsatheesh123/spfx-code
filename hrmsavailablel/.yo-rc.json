@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "hrmsavailablel",
+    "libraryId": "28b9792c-8bea-4faf-92a5-d2541161776e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "hrmsavailablel",
+    "solutionShortDescription": "hrmsavailablel description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

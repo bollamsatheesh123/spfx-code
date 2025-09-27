@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "hrmsconsume",
+    "libraryId": "a80e2b3e-95cb-4b60-b399-e1b1ac0e23e9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "hrmsconsume",
+    "solutionShortDescription": "hrmsconsume description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "hrmsavailable-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hrmsavailable/HrmsavailableWebPart.js",
+          "manifest": "./src/webparts/hrmsavailable/HrmsavailableWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HrmsavailableWebPartStrings": "lib/webparts/hrmsavailable/loc/{locale}.js"
+  }
+}

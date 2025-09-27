@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hrmsavailablel-client-side-solution",
+    "id": "28b9792c-8bea-4faf-92a5-d2541161776e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "hrmsavailablel description"
+      },
+      "longDescription": {
+        "default": "hrmsavailablel description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "hrmsavailablel Feature",
+        "description": "The feature that activates elements of the hrmsavailablel solution.",
+        "id": "21365514-aeef-47a9-ba84-746161ae70b5",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/hrmsavailablel.sppkg"
+  }
+}
