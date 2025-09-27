@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "uploadbutton-client-side-solution",
+    "id": "a488d9c9-1bd8-49df-b492-70c18dd587e6",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "uploadbutton description"
+      },
+      "longDescription": {
+        "default": "uploadbutton description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "uploadbutton Feature",
+        "description": "The feature that activates elements of the uploadbutton solution.",
+        "id": "f4ed1136-3996-4e4b-8123-90c3a0082428",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/uploadbutton.sppkg"
+  }
+}
