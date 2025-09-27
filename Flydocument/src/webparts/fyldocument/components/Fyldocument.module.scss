@@ -1,0 +1,163 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.fyldocument {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  font-family: 'Segoe UI', sans-serif;
+
+  h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  .pdfModal {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    max-width: 90%;
+    max-height: 90%;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.3s ease-in-out;
+
+    iframe {
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  .uploadSection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+
+    input[type="file"] {
+      border: 1px solid #ccc;
+      padding: 6px 8px;
+      border-radius: 6px;
+      background: #fff;
+      transition: all 0.3s ease;
+
+      &:hover {
+        border-color: #0078d4;
+        box-shadow: 0 0 5px rgba(0,120,212,0.3);
+      }
+    }
+
+    button {
+      background-color: #0078d4;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 6px;
+      padding: 6px 18px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+
+      &:hover {
+        background-color: #005a9e;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+
+      &:active {
+        transform: translateY(0);
+        box-shadow: none;
+      }
+    }
+  }
+
+  .hoverRow {
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #e6f7ff !important;
+      transform: scale(1.02);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    }
+  }
+
+  .headerSearchRow {
+    display: flex;
+    padding: 4px 8px;
+    border-bottom: 1px solid #ccc;
+    background-color: #fafafa;
+
+    input {
+      flex: 1;
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #0078d4;
+        box-shadow: 0 0 5px rgba(0, 120, 212, 0.5);
+      }
+    }
+  }
+
+
+  .fullscreenModal {
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+  .ms-DetailsRow {
+    transition: background 0.3s ease, transform 0.3s ease;
+
+    &:hover {
+      background-color: #f3f2f1;
+      transform: translateX(3px);
+    }
+
+    .highlightText {
+      background-color: #fff59d;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+  }
+
+  .ms-DetailsHeader {
+    font-weight: 600;
+    background-color: #f3f2f1;
+    border-bottom: 2px solid #ccc;
+  }
+
+  .statusMessage {
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0078d4;
+
+    &.error {
+      color: #d83b01;
+    }
+
+    &.success {
+      color: #107c10;
+    }
+  }
+
+  .fileList {
+    margin-top: 15px;
+  }
+}

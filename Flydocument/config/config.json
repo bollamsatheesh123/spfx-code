@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "fyldocument-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/fyldocument/FyldocumentWebPart.js",
+          "manifest": "./src/webparts/fyldocument/FyldocumentWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FyldocumentWebPartStrings": "lib/webparts/fyldocument/loc/{locale}.js"
+  }
+}

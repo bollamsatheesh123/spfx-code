@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "flydocument",
+    "libraryId": "226ed328-83ba-415d-b6bc-2f2846e5a50e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "flydocument",
+    "solutionShortDescription": "flydocument description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
